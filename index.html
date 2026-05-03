@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta para Emely</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #ffdde1 0, #ee9ca7 40%, #1f1f2b 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      color: #222;
+    }
+
+    .card {
+      background: #fff;
+      max-width: 700px;
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+      padding: 32px 26px 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      background: rgba(238, 156, 167, 0.18);
+      border-radius: 50%;
+      top: -80px;
+      right: -60px;
+      filter: blur(2px);
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      background: rgba(255, 221, 225, 0.5);
+      border-radius: 50%;
+      bottom: -70px;
+      left: -40px;
+      filter: blur(1px);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #b35a6b;
+      background: #ffe6ec;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 6px;
+      color: #2b1b25;
+      position: relative;
+      z-index: 1;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #7a5a6a;
+      margin-bottom: 22px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .divider {
+      width: 70px;
+      height: 2px;
+      background: linear-gradient(90deg, #ee9ca7, #ffdde1);
+      border-radius: 999px;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .body-text {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #3b2a34;
+      position: relative;
+      z-index: 1;
+      white-space: pre-line;
+    }
+
+    .body-text p {
+      margin-bottom: 14px;
+    }
+
+    .signature {
+      margin-top: 18px;
+      font-weight: 600;
+      color: #2b1b25;
+    }
+
+    .footer-note {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #9a7a8a;
+      text-align: right;
+      position: relative;
+      z-index: 1;
+    }
+
+    .heart {
+      color: #e63956;
+      font-size: 16px;
+      margin-left: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 24px 18px 22px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      .body-text {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="tag">Carta para Emely</div>
+    <h1>Para Emely</h1>
+    <div class="subtitle">Escrita desde el corazón, para que la leas despacio.</div>
+    <div class="divider"></div>
+
+    <div class="body-text">
+      <p>Querida Emely,</p>
+
+      <p>
+Hay sentimientos que nacen tan profundo que las palabras parecen pequeñas, pero aun así quiero intentar escribirte lo que mi corazón guarda cada vez que pienso en ti.
+
+Desde que llegaste a mi vida, todo cambió de una manera suave, casi mágica. Tus ojos café, tan cálidos y tan vivos, tienen una luz que no se encuentra en cualquier parte. Cuando los recuerdo, siento que el mundo se vuelve más tranquilo, como si tu mirada pudiera ordenar mis pensamientos y calmar mis días.
+
+A veces cierro los ojos y te imagino cerca, tan cerca que podría sentir tu respiración mezclándose con la mía. No es un sueño exagerado; es un deseo sincero, limpio, profundo… como si mi alma reconociera la tuya y supiera que contigo todo tiene sentido.
+
+Tú no haces ruido, no buscas llamar la atención. Simplemente existes, y con eso iluminas todo. Eres esa brisa que llega sin avisar y cambia el aire entero. Eres la calma después de un día difícil. Eres la chispa que me despierta en la noche y me hace sonreír sin razón.
+
+Si alguna vez dudas de lo que significas para mí, recuerda esto:
+mi cariño por ti no se apaga, no se esconde, no se confunde.
+Late.
+Crece.
+Permanece.
+
+Y si el mundo me pidiera escribir la línea más hermosa que pueda, solo escribiría tu nombre.
+      </p>
+
+      <p class="signature">
+Con todo lo que soy,<br>
+Anthony
+      </p>
+    </div>
+
+    <div class="footer-note">
+      Hecho solo para ti, Emely<span class="heart">♥</span>
+    </div>
+  </div>
+</body>
+</html>
